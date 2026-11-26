@@ -1,4 +1,4 @@
-package com.user.api.learning_crud.entity;
+package com.user.api.enterprise_appsec_lab.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;

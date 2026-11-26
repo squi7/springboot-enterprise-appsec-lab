@@ -1,7 +1,7 @@
-package com.user.api.learning_crud.mapper;
+package com.user.api.enterprise_appsec_lab.mapper;
 
-import com.user.api.learning_crud.dto.UserResponse;
-import com.user.api.learning_crud.entity.User;
+import com.user.api.enterprise_appsec_lab.dto.UserResponse;
+import com.user.api.enterprise_appsec_lab.entity.User;
 import org.springframework.stereotype.Component;
 
 @Component

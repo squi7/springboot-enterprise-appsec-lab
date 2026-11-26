@@ -1,4 +1,4 @@
-package com.user.api.learning_crud.dto;
+package com.user.api.enterprise_appsec_lab.dto;
 
 
 import jakarta.validation.constraints.*;

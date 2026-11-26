@@ -1,13 +1,13 @@
-package com.user.api.learning_crud.service;
+package com.user.api.enterprise_appsec_lab.service;
 
-import com.user.api.learning_crud.dto.UserRequest;
-import com.user.api.learning_crud.dto.UserResponse;
-import com.user.api.learning_crud.dto.UserUpdateRequest;
-import com.user.api.learning_crud.entity.User;
-import com.user.api.learning_crud.exception.EmailAlreadyExistsException;
-import com.user.api.learning_crud.exception.UserNotFoundException;
-import com.user.api.learning_crud.mapper.UserMapper;
-import com.user.api.learning_crud.repository.UserRepository;
+import com.user.api.enterprise_appsec_lab.dto.UserRequest;
+import com.user.api.enterprise_appsec_lab.dto.UserResponse;
+import com.user.api.enterprise_appsec_lab.dto.UserUpdateRequest;
+import com.user.api.enterprise_appsec_lab.entity.User;
+import com.user.api.enterprise_appsec_lab.exception.EmailAlreadyExistsException;
+import com.user.api.enterprise_appsec_lab.exception.UserNotFoundException;
+import com.user.api.enterprise_appsec_lab.mapper.UserMapper;
+import com.user.api.enterprise_appsec_lab.repository.UserRepository;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;

@@ -1,9 +1,9 @@
-package com.user.api.learning_crud.controller;
+package com.user.api.enterprise_appsec_lab.controller;
 
-import com.user.api.learning_crud.dto.UserRequest;
-import com.user.api.learning_crud.dto.UserResponse;
-import com.user.api.learning_crud.dto.UserUpdateRequest;
-import com.user.api.learning_crud.service.UserService;
+import com.user.api.enterprise_appsec_lab.dto.UserRequest;
+import com.user.api.enterprise_appsec_lab.dto.UserResponse;
+import com.user.api.enterprise_appsec_lab.dto.UserUpdateRequest;
+import com.user.api.enterprise_appsec_lab.service.UserService;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.PositiveOrZero;
@@ -54,7 +54,7 @@ public class UserController {
         Pageable pageable = PageRequest.of(
                 page,
                 safeSize,
-                Sort.by(Sort.Direction.DESC, "id")
+                Sort.by(Sort.Direction.ASC, "id")
         );
 
         return ResponseEntity.ok(userService.getUsers(pageable));

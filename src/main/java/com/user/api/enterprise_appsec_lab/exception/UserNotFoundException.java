@@ -1,4 +1,4 @@
-package com.user.api.learning_crud.exception;
+package com.user.api.enterprise_appsec_lab.exception;
 
 public class UserNotFoundException extends RuntimeException {
 

@@ -1,6 +1,6 @@
-package com.user.api.learning_crud.exception;
+package com.user.api.enterprise_appsec_lab.exception;
 
-import com.user.api.learning_crud.dto.ApiError;
+import com.user.api.enterprise_appsec_lab.dto.ApiError;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;

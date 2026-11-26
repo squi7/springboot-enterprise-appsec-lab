@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.user.api</groupId>
-	<artifactId>learning-crud</artifactId>
+	<artifactId>spring-boot-enterprise-appsec-lab</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
